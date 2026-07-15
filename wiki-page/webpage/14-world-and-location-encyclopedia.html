@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Use this page to identify planets, surface locations, enemies, and resources.">
+  <title>World &amp; Location Encyclopedia · Wayward Cosmos Wiki</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/wiki.css">
+</head>
+<body data-page="14-world-and-location-encyclopedia.html">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="reading-progress" id="readingProgress"></div>
+  <header class="topbar">
+    <button class="icon-button menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="brand brand-mobile" href="index.html"><span class="brand-mark">WC</span><span>WAYWARD <b>COSMOS</b></span></a>
+    <button class="search-trigger" id="searchTrigger" aria-label="Search wiki"><span class="search-glyph">⌕</span><span class="search-copy">Search the archives</span><kbd>/</kbd></button>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head">
+        <a class="brand" href="index.html"><span class="brand-mark">WC</span><span class="brand-words">WAYWARD <b>COSMOS</b><small>EXPEDITION ARCHIVE</small></span></a>
+        <button class="icon-button close-menu" id="closeMenu" aria-label="Close navigation">×</button>
+      </div>
+      <nav class="primary-nav" aria-label="Wiki navigation"><div class="nav-group"><div class="nav-kicker">OVERVIEW</div><a class="nav-link" href="index.html"><span class="nav-index">⌂</span><span>Home</span></a></div><div class="nav-group"><div class="nav-kicker">PILOT HANDBOOK</div><a class="nav-link" href="01-getting-started-and-controls.html"><span class="nav-index">01</span><span>Getting Started</span></a><a class="nav-link" href="02-game-loop-and-progression.html"><span class="nav-index">02</span><span>The Expedition Loop</span></a><a class="nav-link" href="03-galaxy-navigation-and-wormholes.html"><span class="nav-index">03</span><span>Galaxy Map, Travel &amp; Wormholes</span></a><a class="nav-link" href="04-star-systems-and-spaceflight.html"><span class="nav-index">04</span><span>Star Systems &amp; Spaceflight</span></a><a class="nav-link" href="05-space-combat.html"><span class="nav-index">05</span><span>Space Combat</span></a><a class="nav-link" href="06-planets-and-surface-flight.html"><span class="nav-index">06</span><span>Planets &amp; Surface Flight</span></a><a class="nav-link" href="07-surface-sites-and-on-foot-exploration.html"><span class="nav-index">07</span><span>Surface Sites &amp; On-Foot Exploration</span></a><a class="nav-link" href="08-crew-and-personal-gear.html"><span class="nav-index">08</span><span>Crew &amp; Personal Gear</span></a><a class="nav-link" href="09-ships-parts-and-fleet.html"><span class="nav-index">09</span><span>Ships, Parts &amp; Fleet</span></a><a class="nav-link" href="10-stations-economy-and-salvage.html"><span class="nav-index">10</span><span>Stations, Economy &amp; Salvage</span></a></div><div class="nav-group"><div class="nav-kicker">MULTIPLAYER</div><a class="nav-link" href="11-multiplayer-and-player-trading.html"><span class="nav-index">11</span><span>Multiplayer &amp; Player Trading</span></a></div><div class="nav-group"><div class="nav-kicker">PLAYER GUIDE</div><a class="nav-link" href="12-interface-audio-and-accessibility.html"><span class="nav-index">12</span><span>Interface, Audio &amp; Accessibility</span></a><a class="nav-link" href="13-saving-settings-and-recovery.html"><span class="nav-index">13</span><span>Saving, Settings &amp; Recovery</span></a></div><div class="nav-group"><div class="nav-kicker">ENCYCLOPEDIA</div><a class="nav-link active" href="14-world-and-location-encyclopedia.html"><span class="nav-index">14</span><span>World &amp; Location Encyclopedia</span></a><a class="nav-link" href="15-equipment-encyclopedia.html"><span class="nav-index">15</span><span>Equipment Encyclopedia</span></a></div><div class="nav-group"><div class="nav-kicker">STRATEGY</div><a class="nav-link" href="16-strategy-guide.html"><span class="nav-index">16</span><span>Strategy Guide</span></a></div><div class="nav-group"><div class="nav-kicker">SUPPORT</div><a class="nav-link" href="17-player-faq.html"><span class="nav-index">17</span><span>Player FAQ</span></a><a class="nav-link" href="18-glossary.html"><span class="nav-index">18</span><span>Glossary</span></a></div></nav>
+      <div class="sidebar-status"><span class="status-light"></span><div><b>ARCHIVE ONLINE</b><small>19 nodes indexed</small></div></div>
+    </aside>
+    <div class="sidebar-scrim" id="sidebarScrim"></div>
+    <main class="main-panel">
+      <article class="article">
+        <header class="article-header">
+          <div class="eyebrow"><span>ENCYCLOPEDIA</span><i></i><span>NODE 14</span></div>
+          <h1>World &amp; Location Encyclopedia</h1>
+          <p class="article-deck">Use this page to identify planets, surface locations, enemies, and resources.</p>
+          <div class="article-meta"><span><i class="meta-dot cyan"></i> PLAYER HANDBOOK</span><span><i class="meta-dot amber"></i> CURRENT GUIDE</span></div>
+        </header>
+        <div class="article-content"><p><a href="13-saving-settings-and-recovery.html">← Saving, Settings &amp; Recovery</a> · <a href="15-equipment-encyclopedia.html">Equipment Encyclopedia →</a></p>
+<p>Use this page to identify planets, surface locations, enemies, and resources.</p>
+<h2 id="planet-types">Planet types<a class="anchor" href="#planet-types" aria-label="Link to Planet types">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th>Type</th><th>Landable</th><th>What to expect</th></tr></thead><tbody>
+<tr><td>Terran</td><td>yes</td><td>temperate land, oceans, broad location variety</td></tr>
+<tr><td>Ocean</td><td>yes</td><td>water-dominant terrain, marine industry</td></tr>
+<tr><td>Desert</td><td>yes</td><td>sand, rock, quarries, rigs, ruins</td></tr>
+<tr><td>Ice</td><td>yes</td><td>frozen terrain and cold facilities</td></tr>
+<tr><td>Lava</td><td>yes</td><td>volcanic crust and heavy industry</td></tr>
+<tr><td>Rock</td><td>yes</td><td>barren stone, mining and outposts</td></tr>
+<tr><td>Toxic</td><td>yes</td><td>chemical landscapes and sealed facilities</td></tr>
+<tr><td>Gas</td><td>no</td><td>large banded gas giant</td></tr>
+<tr><td>Crystal</td><td>yes</td><td>luminous mineral terrain and crystal gardens</td></tr>
+<tr><td>Fungal</td><td>yes</td><td>giant growths, groves, and hives</td></tr>
+<tr><td>Ash</td><td>yes</td><td>cinder landscapes and abandoned sites</td></tr>
+<tr><td>Tundra</td><td>yes</td><td>cold sparse ground, domes, and vaults</td></tr>
+<tr><td>Swamp</td><td>yes</td><td>wet biological terrain</td></tr>
+<tr><td>Irradiated</td><td>yes</td><td>scarred hazardous landscape</td></tr>
+<tr><td>Obsidian</td><td>yes</td><td>black glass terrain and ancient sites</td></tr>
+<tr><td>Coral</td><td>yes</td><td>reef-like organic and mineral formations</td></tr>
+<tr><td>Salt</td><td>yes</td><td>bright flats and brine industry</td></tr>
+<tr><td>Ecumenopolis</td><td>yes</td><td>planet-wide city grids and many locations</td></tr>
+<tr><td>Eden</td><td>yes</td><td>lush, unusually hospitable biosphere</td></tr>
+<tr><td>Storm</td><td>yes</td><td>turbulent atmosphere and hardened sites</td></tr>
+</tbody></table></div>
+<p>Gas giants cannot be entered. All other types support surface flight and locations.</p>
+<h2 id="civilian-and-industrial-locations">Civilian and industrial locations<a class="anchor" href="#civilian-and-industrial-locations" aria-label="Link to Civilian and industrial locations">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th>Location</th><th>Typical purpose</th></tr></thead><tbody>
+<tr><td>Outpost</td><td>general frontier facility</td></tr>
+<tr><td>Dome</td><td>sealed habitat</td></tr>
+<tr><td>Rig</td><td>resource extraction</td></tr>
+<tr><td>Refinery</td><td>material processing</td></tr>
+<tr><td>Quarry</td><td>open mineral work</td></tr>
+<tr><td>Mine</td><td>underground extraction</td></tr>
+<tr><td>Foundry</td><td>industrial production</td></tr>
+<tr><td>Geothermal Plant</td><td>volcanic power facility</td></tr>
+<tr><td>Fuel Depot</td><td>fuel storage and supply</td></tr>
+<tr><td>Greenhouse</td><td>controlled agriculture</td></tr>
+<tr><td>Kelp Farm</td><td>marine agriculture</td></tr>
+<tr><td>Brine Works</td><td>salt-world extraction</td></tr>
+<tr><td>Shipyard</td><td>complete ships for sale</td></tr>
+<tr><td>Arcology</td><td>large city habitat</td></tr>
+</tbody></table></div>
+<h2 id="hostile-strongholds">Hostile strongholds<a class="anchor" href="#hostile-strongholds" aria-label="Link to Hostile strongholds">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th>Location</th><th>Common danger</th></tr></thead><tbody>
+<tr><td>Bandit Camp</td><td>armed raiders in an open camp</td></tr>
+<tr><td>Raider Den</td><td>fortified raider base</td></tr>
+<tr><td>Prison</td><td>wardens, heavy defenders, secured rooms</td></tr>
+<tr><td>Hive</td><td>creatures and swarm pressure</td></tr>
+<tr><td>Temple</td><td>hostile cultists or alien defenders</td></tr>
+</tbody></table></div>
+<p>Other location types may also contain enemies.</p>
+<h2 id="science-and-storage-locations">Science and storage locations<a class="anchor" href="#science-and-storage-locations" aria-label="Link to Science and storage locations">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th>Location</th><th>Likely finds</th></tr></thead><tbody>
+<tr><td>Laboratory</td><td>data, biological samples, technical gear</td></tr>
+<tr><td>Observatory</td><td>survey data and equipment</td></tr>
+<tr><td>Listening Post</td><td>communications and data</td></tr>
+<tr><td>Data Haven</td><td>valuable stored information</td></tr>
+<tr><td>Seed Vault</td><td>biological material and relics</td></tr>
+<tr><td>Vault</td><td>rich storage with strong defenses</td></tr>
+</tbody></table></div>
+<h2 id="ancient-and-exotic-locations">Ancient and exotic locations<a class="anchor" href="#ancient-and-exotic-locations" aria-label="Link to Ancient and exotic locations">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th>Location</th><th>Character</th></tr></thead><tbody>
+<tr><td>Ruins</td><td>abandoned settlement or structure</td></tr>
+<tr><td>Obelisk</td><td>isolated alien monument</td></tr>
+<tr><td>Temple</td><td>hostile ancient complex</td></tr>
+<tr><td>Gate</td><td>rare alien gateway structure</td></tr>
+<tr><td>Crystal Garden</td><td>luminous mineral growth</td></tr>
+<tr><td>Fungal Grove</td><td>giant living fungal site</td></tr>
+</tbody></table></div>
+<h2 id="wreck-locations">Wreck locations<a class="anchor" href="#wreck-locations" aria-label="Link to Wreck locations">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th>Location</th><th>Character</th></tr></thead><tbody>
+<tr><td>Crash Site</td><td>impact debris and survivors or hostiles</td></tr>
+<tr><td>Downed Freighter</td><td>cargo vessel wreck with internal spaces</td></tr>
+</tbody></table></div>
+<h2 id="space-enemies-by-hull-behavior">Space enemies by hull behavior<a class="anchor" href="#space-enemies-by-hull-behavior" aria-label="Link to Space enemies by hull behavior">#</a></h2>
+<ul class="wiki-list"><li>Delta and Spear: fast interceptors.</li><li>Twin, Orbiter, Crescent, Manta, and Ringship: flankers.</li><li>Gunship, Hammer, Dreadnought, and Beetle: heavy ships.</li><li>Scavenger: flexible middle-weight ship.</li></ul>
+<h2 id="on-foot-enemies">On-foot enemies<a class="anchor" href="#on-foot-enemies" aria-label="Link to On-foot enemies">#</a></h2>
+<h3 id="humanoids">Humanoids<a class="anchor" href="#humanoids" aria-label="Link to Humanoids">#</a></h3>
+<p>Raider, Brute, Scavver, Warden, Cultist, Sniper, Pyro, Heavy, Medic, Zealot, Phase, and Commander.</p>
+<h3 id="creatures">Creatures<a class="anchor" href="#creatures" aria-label="Link to Creatures">#</a></h3>
+<p>Critter, Swarmling, Spitter, Lurker, Stalker, and Broodmother.</p>
+<h3 id="drones">Drones<a class="anchor" href="#drones" aria-label="Link to Drones">#</a></h3>
+<p>Drone, Bomber, Shield Drone, and Hunter.</p>
+<h3 id="emplacements">Emplacements<a class="anchor" href="#emplacements" aria-label="Link to Emplacements">#</a></h3>
+<p>Turret, Heavy Turret, and Mortar.</p>
+<h2 id="resources-and-valuables">Resources and valuables<a class="anchor" href="#resources-and-valuables" aria-label="Link to Resources and valuables">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th>Item</th><th>Description</th></tr></thead><tbody>
+<tr><td>Ore</td><td>mined from asteroids; sold or used for permanent upgrades</td></tr>
+<tr><td>Nebula Gas</td><td>scooped inside nebulas and sold</td></tr>
+<tr><td>Scrap</td><td>common low-value salvage</td></tr>
+<tr><td>Artifact</td><td>rare high-value discovery</td></tr>
+<tr><td>Repair Kit</td><td>repairs ship systems; two can claim a derelict</td></tr>
+<tr><td>Data Chip</td><td>valuable recovered information</td></tr>
+<tr><td>Exotic Alloy</td><td>industrial surface salvage</td></tr>
+<tr><td>Relic</td><td>historic or cultural treasure</td></tr>
+<tr><td>Bio Sample</td><td>laboratory and biological loot</td></tr>
+<tr><td>Spice</td><td>valuable exotic-biome material</td></tr>
+</tbody></table></div>
+<h2 id="deep-space-destination-types">Deep-space destination types<a class="anchor" href="#deep-space-destination-types" aria-label="Link to Deep-space destination types">#</a></h2>
+<p>The galaxy may contain unidentified signals, pulsars, abysses, rogue planets, and wandering comets.</p>
+<p>These destinations lack normal planetary-system guarantees and may be far from station support.</p>
+<h2 id="completion-reminder">Completion reminder<a class="anchor" href="#completion-reminder" aria-label="Link to Completion reminder">#</a></h2>
+<p>A green location marker means every enemy, container, and recoverable body item has been handled. A completed planet has every location discovered and cleared.</p>
+<hr class="section-rule">
+<p>Next: <a href="15-equipment-encyclopedia.html">Equipment Encyclopedia →</a></p></div>
+        <nav class="article-pager" aria-label="Previous and next pages"><a class="pager-card prev" href="13-saving-settings-and-recovery.html"><span class="pager-label">PREV</span><span class="pager-title">← Saving, Settings &amp; Recovery</span></a><a class="pager-card next" href="15-equipment-encyclopedia.html"><span class="pager-label">NEXT</span><span class="pager-title">→ Equipment Encyclopedia</span></a></nav>
+        <footer class="article-footer"><span>WAYWARD COSMOS // EXPEDITION ARCHIVE</span><a href="#top" id="backToTop">RETURN TO TOP ↑</a></footer>
+      </article>
+      <aside class="page-rail"><div class="toc-card"><div class="toc-title">ON THIS PAGE</div><nav><a class="toc-link level-2" href="#planet-types">Planet types</a><a class="toc-link level-2" href="#civilian-and-industrial-locations">Civilian and industrial locations</a><a class="toc-link level-2" href="#hostile-strongholds">Hostile strongholds</a><a class="toc-link level-2" href="#science-and-storage-locations">Science and storage locations</a><a class="toc-link level-2" href="#ancient-and-exotic-locations">Ancient and exotic locations</a><a class="toc-link level-2" href="#wreck-locations">Wreck locations</a><a class="toc-link level-2" href="#space-enemies-by-hull-behavior">Space enemies by hull behavior</a><a class="toc-link level-2" href="#on-foot-enemies">On-foot enemies</a><a class="toc-link level-3" href="#humanoids">Humanoids</a><a class="toc-link level-3" href="#creatures">Creatures</a><a class="toc-link level-3" href="#drones">Drones</a><a class="toc-link level-3" href="#emplacements">Emplacements</a><a class="toc-link level-2" href="#resources-and-valuables">Resources and valuables</a><a class="toc-link level-2" href="#deep-space-destination-types">Deep-space destination types</a><a class="toc-link level-2" href="#completion-reminder">Completion reminder</a></nav></div><div class="rail-chip"><span></span>PILOT-FOCUSED REFERENCE</div></aside>
+    </main>
+  </div>
+  <div class="search-modal" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchTitle" hidden>
+    <div class="search-backdrop" data-close-search></div>
+    <section class="search-panel">
+      <div class="search-box"><span class="search-glyph">⌕</span><input id="searchInput" type="search" autocomplete="off" placeholder="Search systems, gear, planets…" aria-labelledby="searchTitle"><kbd>ESC</kbd></div>
+      <h2 id="searchTitle" class="sr-only">Search the Wayward Cosmos Wiki</h2>
+      <div class="search-hint" id="searchHint">TYPE TO QUERY 19 ARCHIVE NODES</div>
+      <div class="search-results" id="searchResults"></div>
+    </section>
+  </div>
+  <script src="assets/js/wiki.js" defer></script>
+</body>
+</html>

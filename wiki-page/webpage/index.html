@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Welcome, pilot. This wiki explains the game entirely from the player’s point of view. It covers controls, navigation, combat, planets, surface expeditions, crew, equipment, ships, stations,…">
+  <title>Home · Wayward Cosmos Wiki</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/wiki.css">
+</head>
+<body data-page="index.html">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="reading-progress" id="readingProgress"></div>
+  <header class="topbar">
+    <button class="icon-button menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="brand brand-mobile" href="index.html"><span class="brand-mark">WC</span><span>WAYWARD <b>COSMOS</b></span></a>
+    <button class="search-trigger" id="searchTrigger" aria-label="Search wiki"><span class="search-glyph">⌕</span><span class="search-copy">Search the archives</span><kbd>/</kbd></button>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head">
+        <a class="brand" href="index.html"><span class="brand-mark">WC</span><span class="brand-words">WAYWARD <b>COSMOS</b><small>EXPEDITION ARCHIVE</small></span></a>
+        <button class="icon-button close-menu" id="closeMenu" aria-label="Close navigation">×</button>
+      </div>
+      <nav class="primary-nav" aria-label="Wiki navigation"><div class="nav-group"><div class="nav-kicker">OVERVIEW</div><a class="nav-link active" href="index.html"><span class="nav-index">⌂</span><span>Home</span></a></div><div class="nav-group"><div class="nav-kicker">PILOT HANDBOOK</div><a class="nav-link" href="01-getting-started-and-controls.html"><span class="nav-index">01</span><span>Getting Started</span></a><a class="nav-link" href="02-game-loop-and-progression.html"><span class="nav-index">02</span><span>The Expedition Loop</span></a><a class="nav-link" href="03-galaxy-navigation-and-wormholes.html"><span class="nav-index">03</span><span>Galaxy Map, Travel &amp; Wormholes</span></a><a class="nav-link" href="04-star-systems-and-spaceflight.html"><span class="nav-index">04</span><span>Star Systems &amp; Spaceflight</span></a><a class="nav-link" href="05-space-combat.html"><span class="nav-index">05</span><span>Space Combat</span></a><a class="nav-link" href="06-planets-and-surface-flight.html"><span class="nav-index">06</span><span>Planets &amp; Surface Flight</span></a><a class="nav-link" href="07-surface-sites-and-on-foot-exploration.html"><span class="nav-index">07</span><span>Surface Sites &amp; On-Foot Exploration</span></a><a class="nav-link" href="08-crew-and-personal-gear.html"><span class="nav-index">08</span><span>Crew &amp; Personal Gear</span></a><a class="nav-link" href="09-ships-parts-and-fleet.html"><span class="nav-index">09</span><span>Ships, Parts &amp; Fleet</span></a><a class="nav-link" href="10-stations-economy-and-salvage.html"><span class="nav-index">10</span><span>Stations, Economy &amp; Salvage</span></a></div><div class="nav-group"><div class="nav-kicker">MULTIPLAYER</div><a class="nav-link" href="11-multiplayer-and-player-trading.html"><span class="nav-index">11</span><span>Multiplayer &amp; Player Trading</span></a></div><div class="nav-group"><div class="nav-kicker">PLAYER GUIDE</div><a class="nav-link" href="12-interface-audio-and-accessibility.html"><span class="nav-index">12</span><span>Interface, Audio &amp; Accessibility</span></a><a class="nav-link" href="13-saving-settings-and-recovery.html"><span class="nav-index">13</span><span>Saving, Settings &amp; Recovery</span></a></div><div class="nav-group"><div class="nav-kicker">ENCYCLOPEDIA</div><a class="nav-link" href="14-world-and-location-encyclopedia.html"><span class="nav-index">14</span><span>World &amp; Location Encyclopedia</span></a><a class="nav-link" href="15-equipment-encyclopedia.html"><span class="nav-index">15</span><span>Equipment Encyclopedia</span></a></div><div class="nav-group"><div class="nav-kicker">STRATEGY</div><a class="nav-link" href="16-strategy-guide.html"><span class="nav-index">16</span><span>Strategy Guide</span></a></div><div class="nav-group"><div class="nav-kicker">SUPPORT</div><a class="nav-link" href="17-player-faq.html"><span class="nav-index">17</span><span>Player FAQ</span></a><a class="nav-link" href="18-glossary.html"><span class="nav-index">18</span><span>Glossary</span></a></div></nav>
+      <div class="sidebar-status"><span class="status-light"></span><div><b>ARCHIVE ONLINE</b><small>19 nodes indexed</small></div></div>
+    </aside>
+    <div class="sidebar-scrim" id="sidebarScrim"></div>
+    <main class="main-panel">
+      <article class="article">
+        <header class="article-header">
+          <div class="eyebrow"><span>OVERVIEW</span><i></i><span>NODE 00</span></div>
+          <h1>Home</h1>
+          <p class="article-deck">Welcome, pilot. This wiki explains the game entirely from the player’s point of view. It covers controls, navigation, combat, planets, surface expeditions, crew, equipment, ships, stations,…</p>
+          <div class="article-meta"><span><i class="meta-dot cyan"></i> PLAYER HANDBOOK</span><span><i class="meta-dot amber"></i> CURRENT GUIDE</span></div>
+        </header>
+        <div class="article-content"><blockquote><span class="quote-mark">//</span><p>The complete player handbook for exploring, fighting, surviving, trading, and building an expedition across the Wayward Cosmos.</p></blockquote>
+<figure class="wiki-figure"><img src="assets/screenshots/01-launch-collection.png" alt="A ship waiting in the Launch Collection" loading="lazy"><figcaption>A ship waiting in the Launch Collection</figcaption></figure>
+<p>Welcome, pilot. This wiki explains the game entirely from the player’s point of view. It covers controls, navigation, combat, planets, surface expeditions, crew, equipment, ships, stations, multiplayer, progression, saving, and recovery from disasters.</p>
+<p>New players should begin with <a href="01-getting-started-and-controls.html">Getting Started &amp; Controls</a>. Experienced pilots can jump directly to an encyclopedia, strategy page, or the <a href="17-player-faq.html">Player FAQ</a>.</p>
+<h2 id="find-what-you-need">Find what you need<a class="anchor" href="#find-what-you-need" aria-label="Link to Find what you need">#</a></h2>
+<div class="table-scroll"><table><thead><tr><th>I want to…</th><th>Go to…</th></tr></thead><tbody>
+<tr><td>start a campaign and learn the controls</td><td><a href="01-getting-started-and-controls.html">Getting Started &amp; Controls</a></td></tr>
+<tr><td>understand the main gameplay loop</td><td><a href="02-game-loop-and-progression.html">The Expedition Loop</a></td></tr>
+<tr><td>travel between stars or enter a wormhole</td><td><a href="03-galaxy-navigation-and-wormholes.html">Galaxy Map, Travel &amp; Wormholes</a></td></tr>
+<tr><td>fly, dock, mine, scoop gas, or use autopilot</td><td><a href="04-star-systems-and-spaceflight.html">Star Systems &amp; Spaceflight</a></td></tr>
+<tr><td>survive hostile ships</td><td><a href="05-space-combat.html">Space Combat</a></td></tr>
+<tr><td>enter an atmosphere and find locations</td><td><a href="06-planets-and-surface-flight.html">Planets &amp; Surface Flight</a></td></tr>
+<tr><td>fight, loot, and extract on foot</td><td><a href="07-surface-sites-and-on-foot-exploration.html">Surface Sites &amp; On-Foot Exploration</a></td></tr>
+<tr><td>manage crew or personal loadouts</td><td><a href="08-crew-and-personal-gear.html">Crew &amp; Personal Gear</a></td></tr>
+<tr><td>compare ships and installed systems</td><td><a href="09-ships-parts-and-fleet.html">Ships, Parts &amp; Fleet</a></td></tr>
+<tr><td>buy, sell, repair, hire, or salvage</td><td><a href="10-stations-economy-and-salvage.html">Stations, Economy &amp; Salvage</a></td></tr>
+<tr><td>play with friends or trade with another pilot</td><td><a href="11-multiplayer-and-player-trading.html">Multiplayer &amp; Player Trading</a></td></tr>
+<tr><td>understand the HUD or change audio and display options</td><td><a href="12-interface-audio-and-accessibility.html">Interface, Audio &amp; Accessibility</a></td></tr>
+<tr><td>save safely or recover from a loss</td><td><a href="13-saving-settings-and-recovery.html">Saving, Settings &amp; Recovery</a></td></tr>
+<tr><td>look up planets, locations, enemies, and resources</td><td><a href="14-world-and-location-encyclopedia.html">World &amp; Location Encyclopedia</a></td></tr>
+<tr><td>look up weapons, suits, ship parts, and hulls</td><td><a href="15-equipment-encyclopedia.html">Equipment Encyclopedia</a></td></tr>
+<tr><td>get practical survival and progression advice</td><td><a href="16-strategy-guide.html">Strategy Guide</a></td></tr>
+<tr><td>solve a common problem</td><td><a href="17-player-faq.html">Player FAQ</a></td></tr>
+</tbody></table></div>
+<h2 id="what-kind-of-game-is-it">What kind of game is it?<a class="anchor" href="#what-kind-of-game-is-it" aria-label="Link to What kind of game is it?">#</a></h2>
+<p>Wayward Cosmos is a procedural space adventure built around one persistent expedition. You begin by choosing a ship, then explore a generated galaxy containing stars, deep-space signals, stations, asteroid fields, nebulas, derelicts, hostile contacts, planets, and surface locations.</p>
+<p>Your expedition has two connected survival layers:</p>
+<ul class="wiki-list"><li><strong>The ship layer:</strong> hull integrity, shields, fuel, installed systems, cargo, crew capacity, and a fleet of replacement ships.</li><li><strong>The explorer layer:</strong> personal health, armor, shield emitter, weapons, medkits, and a limited pack.</li></ul>
+<p>A powerful ship does not automatically make its crew strong on foot. Likewise, an excellent explorer cannot rescue a badly damaged ship without fuel or working systems. Successful campaigns prepare both layers.</p>
+<h2 id="the-journey-at-a-glance">The journey at a glance<a class="anchor" href="#the-journey-at-a-glance" aria-label="Link to The journey at a glance">#</a></h2>
+<ol class="wiki-list"><li>Choose a starting ship and galaxy.</li><li>Explore the home system.</li><li>Mine, salvage, fight, survey planets, and raid surface locations.</li><li>Return to stations to sell, repair, hire, refit, and manage the fleet.</li><li>Travel farther from home for tougher enemies and better rewards.</li><li>Reach the galactic center and survive the wormhole approach.</li><li>Enter a deeper galaxy with a new equipment tier range.</li><li>Build again and push farther.</li></ol>
+<h2 id="important-things-to-know-before-launching">Important things to know before launching<a class="anchor" href="#important-things-to-know-before-launching" aria-label="Link to Important things to know before launching">#</a></h2>
+<ul class="wiki-list"><li>The same galaxy seed produces the same overall universe and discoveries.</li><li>Danger rises from 0 to 5 as you travel away from home.</li><li>Crew deaths are permanent unless you load an earlier save.</li><li>The active ship can be permanently destroyed. Stored fleet ships act as replacements.</li><li>Losing every crew member or every usable ship forces you to load a save.</li><li>Running out of fuel is not an automatic game over; the ship transmits an SOS.</li><li>A surface site is not fully cleared until enemies, containers, and recoverable body loot are all dealt with.</li><li>Multiplayer supports up to four Steam pilots.</li></ul>
+<h2 id="recommended-first-reading">Recommended first reading<a class="anchor" href="#recommended-first-reading" aria-label="Link to Recommended first reading">#</a></h2>
+<ol class="wiki-list"><li><a href="01-getting-started-and-controls.html">Getting Started &amp; Controls</a></li><li><a href="02-game-loop-and-progression.html">The Expedition Loop</a></li><li><a href="13-saving-settings-and-recovery.html">Saving, Settings &amp; Recovery</a></li></ol>
+<hr class="section-rule">
+<p>Next: <a href="01-getting-started-and-controls.html">Getting Started &amp; Controls →</a></p></div>
+        <nav class="article-pager" aria-label="Previous and next pages"><span class="pager-spacer"></span><a class="pager-card next" href="01-getting-started-and-controls.html"><span class="pager-label">NEXT</span><span class="pager-title">→ Getting Started</span></a></nav>
+        <footer class="article-footer"><span>WAYWARD COSMOS // EXPEDITION ARCHIVE</span><a href="#top" id="backToTop">RETURN TO TOP ↑</a></footer>
+      </article>
+      <aside class="page-rail"><div class="toc-card"><div class="toc-title">ON THIS PAGE</div><nav><a class="toc-link level-2" href="#find-what-you-need">Find what you need</a><a class="toc-link level-2" href="#what-kind-of-game-is-it">What kind of game is it?</a><a class="toc-link level-2" href="#the-journey-at-a-glance">The journey at a glance</a><a class="toc-link level-2" href="#important-things-to-know-before-launching">Important things to know before launching</a><a class="toc-link level-2" href="#recommended-first-reading">Recommended first reading</a></nav></div><div class="rail-chip"><span></span>PILOT-FOCUSED REFERENCE</div></aside>
+    </main>
+  </div>
+  <div class="search-modal" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchTitle" hidden>
+    <div class="search-backdrop" data-close-search></div>
+    <section class="search-panel">
+      <div class="search-box"><span class="search-glyph">⌕</span><input id="searchInput" type="search" autocomplete="off" placeholder="Search systems, gear, planets…" aria-labelledby="searchTitle"><kbd>ESC</kbd></div>
+      <h2 id="searchTitle" class="sr-only">Search the Wayward Cosmos Wiki</h2>
+      <div class="search-hint" id="searchHint">TYPE TO QUERY 19 ARCHIVE NODES</div>
+      <div class="search-results" id="searchResults"></div>
+    </section>
+  </div>
+  <script src="assets/js/wiki.js" defer></script>
+</body>
+</html>

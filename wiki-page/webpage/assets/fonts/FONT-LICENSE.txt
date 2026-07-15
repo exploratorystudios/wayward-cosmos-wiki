@@ -1,0 +1,3 @@
+DejaVu Sans Mono is licensed under the DejaVu Fonts License (a permissive,
+Bitstream Vera-derived license) which permits redistribution and bundling.
+See https://dejavu-fonts.github.io/License.html for the full text.

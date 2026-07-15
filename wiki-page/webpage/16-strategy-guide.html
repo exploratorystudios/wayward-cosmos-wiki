@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Your first goal is not maximum damage. It is a stable expedition that can survive mistakes.">
+  <title>Strategy Guide · Wayward Cosmos Wiki</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/wiki.css">
+</head>
+<body data-page="16-strategy-guide.html">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="reading-progress" id="readingProgress"></div>
+  <header class="topbar">
+    <button class="icon-button menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="brand brand-mobile" href="index.html"><span class="brand-mark">WC</span><span>WAYWARD <b>COSMOS</b></span></a>
+    <button class="search-trigger" id="searchTrigger" aria-label="Search wiki"><span class="search-glyph">⌕</span><span class="search-copy">Search the archives</span><kbd>/</kbd></button>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head">
+        <a class="brand" href="index.html"><span class="brand-mark">WC</span><span class="brand-words">WAYWARD <b>COSMOS</b><small>EXPEDITION ARCHIVE</small></span></a>
+        <button class="icon-button close-menu" id="closeMenu" aria-label="Close navigation">×</button>
+      </div>
+      <nav class="primary-nav" aria-label="Wiki navigation"><div class="nav-group"><div class="nav-kicker">OVERVIEW</div><a class="nav-link" href="index.html"><span class="nav-index">⌂</span><span>Home</span></a></div><div class="nav-group"><div class="nav-kicker">PILOT HANDBOOK</div><a class="nav-link" href="01-getting-started-and-controls.html"><span class="nav-index">01</span><span>Getting Started</span></a><a class="nav-link" href="02-game-loop-and-progression.html"><span class="nav-index">02</span><span>The Expedition Loop</span></a><a class="nav-link" href="03-galaxy-navigation-and-wormholes.html"><span class="nav-index">03</span><span>Galaxy Map, Travel &amp; Wormholes</span></a><a class="nav-link" href="04-star-systems-and-spaceflight.html"><span class="nav-index">04</span><span>Star Systems &amp; Spaceflight</span></a><a class="nav-link" href="05-space-combat.html"><span class="nav-index">05</span><span>Space Combat</span></a><a class="nav-link" href="06-planets-and-surface-flight.html"><span class="nav-index">06</span><span>Planets &amp; Surface Flight</span></a><a class="nav-link" href="07-surface-sites-and-on-foot-exploration.html"><span class="nav-index">07</span><span>Surface Sites &amp; On-Foot Exploration</span></a><a class="nav-link" href="08-crew-and-personal-gear.html"><span class="nav-index">08</span><span>Crew &amp; Personal Gear</span></a><a class="nav-link" href="09-ships-parts-and-fleet.html"><span class="nav-index">09</span><span>Ships, Parts &amp; Fleet</span></a><a class="nav-link" href="10-stations-economy-and-salvage.html"><span class="nav-index">10</span><span>Stations, Economy &amp; Salvage</span></a></div><div class="nav-group"><div class="nav-kicker">MULTIPLAYER</div><a class="nav-link" href="11-multiplayer-and-player-trading.html"><span class="nav-index">11</span><span>Multiplayer &amp; Player Trading</span></a></div><div class="nav-group"><div class="nav-kicker">PLAYER GUIDE</div><a class="nav-link" href="12-interface-audio-and-accessibility.html"><span class="nav-index">12</span><span>Interface, Audio &amp; Accessibility</span></a><a class="nav-link" href="13-saving-settings-and-recovery.html"><span class="nav-index">13</span><span>Saving, Settings &amp; Recovery</span></a></div><div class="nav-group"><div class="nav-kicker">ENCYCLOPEDIA</div><a class="nav-link" href="14-world-and-location-encyclopedia.html"><span class="nav-index">14</span><span>World &amp; Location Encyclopedia</span></a><a class="nav-link" href="15-equipment-encyclopedia.html"><span class="nav-index">15</span><span>Equipment Encyclopedia</span></a></div><div class="nav-group"><div class="nav-kicker">STRATEGY</div><a class="nav-link active" href="16-strategy-guide.html"><span class="nav-index">16</span><span>Strategy Guide</span></a></div><div class="nav-group"><div class="nav-kicker">SUPPORT</div><a class="nav-link" href="17-player-faq.html"><span class="nav-index">17</span><span>Player FAQ</span></a><a class="nav-link" href="18-glossary.html"><span class="nav-index">18</span><span>Glossary</span></a></div></nav>
+      <div class="sidebar-status"><span class="status-light"></span><div><b>ARCHIVE ONLINE</b><small>19 nodes indexed</small></div></div>
+    </aside>
+    <div class="sidebar-scrim" id="sidebarScrim"></div>
+    <main class="main-panel">
+      <article class="article">
+        <header class="article-header">
+          <div class="eyebrow"><span>STRATEGY</span><i></i><span>NODE 16</span></div>
+          <h1>Strategy Guide</h1>
+          <p class="article-deck">Your first goal is not maximum damage. It is a stable expedition that can survive mistakes.</p>
+          <div class="article-meta"><span><i class="meta-dot cyan"></i> PLAYER HANDBOOK</span><span><i class="meta-dot amber"></i> CURRENT GUIDE</span></div>
+        </header>
+        <div class="article-content"><p><a href="15-equipment-encyclopedia.html">← Equipment Encyclopedia</a> · <a href="17-player-faq.html">Player FAQ →</a></p>
+<h2 id="early-game-priorities">Early-game priorities<a class="anchor" href="#early-game-priorities" aria-label="Link to Early-game priorities">#</a></h2>
+<p>Your first goal is not maximum damage. It is a stable expedition that can survive mistakes.</p>
+<p>Recommended order:</p>
+<ol class="wiki-list"><li>Learn braking and target selection.</li><li>Inspect every installed ship system.</li><li>Keep several repair kits.</li><li>Earn credits through safe mining, salvage, or surface exploration.</li><li>Improve weak required systems.</li><li>Equip one strong active explorer.</li><li>Prepare a flight-ready stored ship.</li><li>Begin traveling toward danger 2 and 3.</li></ol>
+<h2 id="choosing-a-starting-ship">Choosing a starting ship<a class="anchor" href="#choosing-a-starting-ship" aria-label="Link to Choosing a starting ship">#</a></h2>
+<p>Every hull family works. Look at:</p>
+<ul class="wiki-list"><li>hull strength;</li><li>crew capacity;</li><li>fuel capacity;</li><li>cargo room;</li><li>jump range;</li><li>weapon performance;</li><li>whether a medbay is installed.</li></ul>
+<p>Choose a ship that supports the activity you enjoy. A miner benefits from cargo and fuel, while an aggressive pilot values engine, shield, and weapon quality.</p>
+<h2 id="building-a-combat-ship">Building a combat ship<a class="anchor" href="#building-a-combat-ship" aria-label="Link to Building a combat ship">#</a></h2>
+<p>Prioritize:</p>
+<ol class="wiki-list"><li>a healthy engine;</li><li>a reliable weapon;</li><li>a strong shield;</li><li>enough radar to see contacts early;</li><li>enough fuel to escape or reach repairs.</li></ol>
+<p>Damage output is only useful if the ship can aim, survive, and leave.</p>
+<h2 id="building-an-exploration-ship">Building an exploration ship<a class="anchor" href="#building-an-exploration-ship" aria-label="Link to Building an exploration ship">#</a></h2>
+<p>Prioritize:</p>
+<ul class="wiki-list"><li>jump range;</li><li>fuel capacity;</li><li>radar;</li><li>cargo space;</li><li>a medbay;</li><li>adequate engine control.</li></ul>
+<p>An exploration ship still needs a weapon and shield. Deep-space destinations can turn dangerous without warning.</p>
+<h2 id="preparing-for-a-planet">Preparing for a planet<a class="anchor" href="#preparing-for-a-planet" aria-label="Link to Preparing for a planet">#</a></h2>
+<p>Before entering the atmosphere:</p>
+<ul class="wiki-list"><li>choose the intended active explorer;</li><li>heal them;</li><li>refill medkits;</li><li>select three useful weapons;</li><li>equip a suit and emitter;</li><li>clear pack room;</li><li>leave ship cargo room;</li><li>save during peaceful flight if the planet is risky.</li></ul>
+<h2 id="clearing-a-surface-site">Clearing a surface site<a class="anchor" href="#clearing-a-surface-site" aria-label="Link to Clearing a surface site">#</a></h2>
+<h3 id="open-areas">Open areas<a class="anchor" href="#open-areas" aria-label="Link to Open areas">#</a></h3>
+<p>Use range and movement. Rifles and beam weapons are strong when sight lines are long.</p>
+<h3 id="tight-rooms">Tight rooms<a class="anchor" href="#tight-rooms" aria-label="Link to Tight rooms">#</a></h3>
+<p>Keep a close-range weapon ready. Avoid stepping through a doorway without checking angles.</p>
+<h3 id="caves">Caves<a class="anchor" href="#caves" aria-label="Link to Caves">#</a></h3>
+<p>Move slowly and let the suit light reveal the route. Listen for enemies and avoid launcher shots at close walls.</p>
+<h3 id="strongholds">Strongholds<a class="anchor" href="#strongholds" aria-label="Link to Strongholds">#</a></h3>
+<p>Deal with support enemies, shield drones, commanders, and explosive threats early. Retreat to cleared ground when overwhelmed.</p>
+<h3 id="before-leaving">Before leaving<a class="anchor" href="#before-leaving" aria-label="Link to Before leaving">#</a></h3>
+<p>Check containers, devices, bodies, and the clearance marker. Transfer pack loot at the pad.</p>
+<h2 id="managing-crew-safely">Managing crew safely<a class="anchor" href="#managing-crew-safely" aria-label="Link to Managing crew safely">#</a></h2>
+<ul class="wiki-list"><li>Keep at least two capable explorers.</li><li>Spread weapons and medkits across the roster.</li><li>Do not send the only well-equipped survivor into every site.</li><li>Use the medbay to restore injured crew between landings.</li><li>Hire before the roster becomes critically small.</li><li>Expand backup space before buying a cramped hull.</li></ul>
+<h2 id="fleet-strategy">Fleet strategy<a class="anchor" href="#fleet-strategy" aria-label="Link to Fleet strategy">#</a></h2>
+<p>A four-ship fleet does not need four identical ships.</p>
+<p>Useful roles include:</p>
+<ul class="wiki-list"><li>active general-purpose ship;</li><li>combat-heavy ship;</li><li>cargo or long-range ship;</li><li>flight-ready emergency reserve.</li></ul>
+<p>The reserve should have every required system, enough crew room, and reasonable fuel.</p>
+<h2 id="economy-strategy">Economy strategy<a class="anchor" href="#economy-strategy" aria-label="Link to Economy strategy">#</a></h2>
+<h3 id="keep">Keep<a class="anchor" href="#keep" aria-label="Link to Keep">#</a></h3>
+<ul class="wiki-list"><li>repair kits;</li><li>ore needed for a near-term foundry upgrade;</li><li>clear ship-system upgrades;</li><li>useful alternate personal weapons;</li><li>one emergency fleet ship.</li></ul>
+<h3 id="sell">Sell<a class="anchor" href="#sell" aria-label="Link to Sell">#</a></h3>
+<ul class="wiki-list"><li>low-value cargo when space is needed;</li><li>clearly inferior duplicate equipment;</li><li>excess resources beyond planned upgrades;</li><li>ships that do not fill a useful role.</li></ul>
+<h3 id="buy-carefully">Buy carefully<a class="anchor" href="#buy-carefully" aria-label="Link to Buy carefully">#</a></h3>
+<p>Station stock is tempting, but an item is worthwhile only if it improves the expedition’s next goal.</p>
+<h2 id="danger-progression">Danger progression<a class="anchor" href="#danger-progression" aria-label="Link to Danger progression">#</a></h2>
+<p>Do not jump straight from home space to the deepest reachable system merely because the jump drive allows it.</p>
+<p>A safer climb is:</p>
+<ul class="wiki-list"><li>danger 0–1: learn, earn, and repair;</li><li>danger 2: find meaningful T2–T3 improvements;</li><li>danger 3: build a strong fleet and roster;</li><li>danger 4: hunt advanced equipment;</li><li>danger 5: prepare for the wormhole.</li></ul>
+<p>Return to safer stations whenever wear or losses begin stacking.</p>
+<h2 id="wormhole-checklist">Wormhole checklist<a class="anchor" href="#wormhole-checklist" aria-label="Link to Wormhole checklist">#</a></h2>
+<p>Before entering the central system:</p>
+<ul class="wiki-list"><li>repair hull and required systems;</li><li>fill fuel;</li><li>bring repair kits;</li><li>equip the best combat ship;</li><li>heal crew;</li><li>prepare a strong active explorer;</li><li>keep a flight-ready stored ship;</li><li>free cargo space for valuable salvage;</li><li>make a manual save;</li><li>in multiplayer, regroup the team.</li></ul>
+<p>The guardian groups are part of the challenge. Do not treat the rift as a harmless map exit.</p>
+<h2 id="using-saves-without-ruining-tension">Using saves without ruining tension<a class="anchor" href="#using-saves-without-ruining-tension" aria-label="Link to Using saves without ruining tension">#</a></h2>
+<p>Keep several rotating manual saves:</p>
+<ul class="wiki-list"><li>a stable station-era save;</li><li>a recent exploration save;</li><li>a pre-wormhole save;</li><li>one slot for experiments.</li></ul>
+<p>This protects the campaign without requiring constant saving after every small action.</p>
+<h2 id="common-strategic-mistakes">Common strategic mistakes<a class="anchor" href="#common-strategic-mistakes" aria-label="Link to Common strategic mistakes">#</a></h2>
+<ul class="wiki-list"><li>Selling every repair kit.</li><li>Ignoring jump-drive wear.</li><li>Entering a site with a full pack.</li><li>Equipping only one crew member.</li><li>Keeping stored ships that are not flight-ready.</li><li>Investing all ore into a temporary hull.</li><li>Chasing enemies into hazards.</li><li>Assuming higher tier always means better current performance.</li><li>Forgetting that body loot blocks site clearance.</li><li>Relying only on the travel autosave.</li></ul>
+<hr class="section-rule">
+<p>Next: <a href="17-player-faq.html">Player FAQ →</a></p></div>
+        <nav class="article-pager" aria-label="Previous and next pages"><a class="pager-card prev" href="15-equipment-encyclopedia.html"><span class="pager-label">PREV</span><span class="pager-title">← Equipment Encyclopedia</span></a><a class="pager-card next" href="17-player-faq.html"><span class="pager-label">NEXT</span><span class="pager-title">→ Player FAQ</span></a></nav>
+        <footer class="article-footer"><span>WAYWARD COSMOS // EXPEDITION ARCHIVE</span><a href="#top" id="backToTop">RETURN TO TOP ↑</a></footer>
+      </article>
+      <aside class="page-rail"><div class="toc-card"><div class="toc-title">ON THIS PAGE</div><nav><a class="toc-link level-2" href="#early-game-priorities">Early-game priorities</a><a class="toc-link level-2" href="#choosing-a-starting-ship">Choosing a starting ship</a><a class="toc-link level-2" href="#building-a-combat-ship">Building a combat ship</a><a class="toc-link level-2" href="#building-an-exploration-ship">Building an exploration ship</a><a class="toc-link level-2" href="#preparing-for-a-planet">Preparing for a planet</a><a class="toc-link level-2" href="#clearing-a-surface-site">Clearing a surface site</a><a class="toc-link level-3" href="#open-areas">Open areas</a><a class="toc-link level-3" href="#tight-rooms">Tight rooms</a><a class="toc-link level-3" href="#caves">Caves</a><a class="toc-link level-3" href="#strongholds">Strongholds</a><a class="toc-link level-3" href="#before-leaving">Before leaving</a><a class="toc-link level-2" href="#managing-crew-safely">Managing crew safely</a><a class="toc-link level-2" href="#fleet-strategy">Fleet strategy</a><a class="toc-link level-2" href="#economy-strategy">Economy strategy</a><a class="toc-link level-3" href="#keep">Keep</a><a class="toc-link level-3" href="#sell">Sell</a><a class="toc-link level-3" href="#buy-carefully">Buy carefully</a><a class="toc-link level-2" href="#danger-progression">Danger progression</a><a class="toc-link level-2" href="#wormhole-checklist">Wormhole checklist</a><a class="toc-link level-2" href="#using-saves-without-ruining-tension">Using saves without ruining tension</a><a class="toc-link level-2" href="#common-strategic-mistakes">Common strategic mistakes</a></nav></div><div class="rail-chip"><span></span>PILOT-FOCUSED REFERENCE</div></aside>
+    </main>
+  </div>
+  <div class="search-modal" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchTitle" hidden>
+    <div class="search-backdrop" data-close-search></div>
+    <section class="search-panel">
+      <div class="search-box"><span class="search-glyph">⌕</span><input id="searchInput" type="search" autocomplete="off" placeholder="Search systems, gear, planets…" aria-labelledby="searchTitle"><kbd>ESC</kbd></div>
+      <h2 id="searchTitle" class="sr-only">Search the Wayward Cosmos Wiki</h2>
+      <div class="search-hint" id="searchHint">TYPE TO QUERY 19 ARCHIVE NODES</div>
+      <div class="search-results" id="searchResults"></div>
+    </section>
+  </div>
+  <script src="assets/js/wiki.js" defer></script>
+</body>
+</html>

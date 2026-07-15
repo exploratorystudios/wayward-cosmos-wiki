@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="During spaceflight, the HUD communicates:">
+  <title>Interface, Audio &amp; Accessibility · Wayward Cosmos Wiki</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/wiki.css">
+</head>
+<body data-page="12-interface-audio-and-accessibility.html">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="reading-progress" id="readingProgress"></div>
+  <header class="topbar">
+    <button class="icon-button menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="brand brand-mobile" href="index.html"><span class="brand-mark">WC</span><span>WAYWARD <b>COSMOS</b></span></a>
+    <button class="search-trigger" id="searchTrigger" aria-label="Search wiki"><span class="search-glyph">⌕</span><span class="search-copy">Search the archives</span><kbd>/</kbd></button>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head">
+        <a class="brand" href="index.html"><span class="brand-mark">WC</span><span class="brand-words">WAYWARD <b>COSMOS</b><small>EXPEDITION ARCHIVE</small></span></a>
+        <button class="icon-button close-menu" id="closeMenu" aria-label="Close navigation">×</button>
+      </div>
+      <nav class="primary-nav" aria-label="Wiki navigation"><div class="nav-group"><div class="nav-kicker">OVERVIEW</div><a class="nav-link" href="index.html"><span class="nav-index">⌂</span><span>Home</span></a></div><div class="nav-group"><div class="nav-kicker">PILOT HANDBOOK</div><a class="nav-link" href="01-getting-started-and-controls.html"><span class="nav-index">01</span><span>Getting Started</span></a><a class="nav-link" href="02-game-loop-and-progression.html"><span class="nav-index">02</span><span>The Expedition Loop</span></a><a class="nav-link" href="03-galaxy-navigation-and-wormholes.html"><span class="nav-index">03</span><span>Galaxy Map, Travel &amp; Wormholes</span></a><a class="nav-link" href="04-star-systems-and-spaceflight.html"><span class="nav-index">04</span><span>Star Systems &amp; Spaceflight</span></a><a class="nav-link" href="05-space-combat.html"><span class="nav-index">05</span><span>Space Combat</span></a><a class="nav-link" href="06-planets-and-surface-flight.html"><span class="nav-index">06</span><span>Planets &amp; Surface Flight</span></a><a class="nav-link" href="07-surface-sites-and-on-foot-exploration.html"><span class="nav-index">07</span><span>Surface Sites &amp; On-Foot Exploration</span></a><a class="nav-link" href="08-crew-and-personal-gear.html"><span class="nav-index">08</span><span>Crew &amp; Personal Gear</span></a><a class="nav-link" href="09-ships-parts-and-fleet.html"><span class="nav-index">09</span><span>Ships, Parts &amp; Fleet</span></a><a class="nav-link" href="10-stations-economy-and-salvage.html"><span class="nav-index">10</span><span>Stations, Economy &amp; Salvage</span></a></div><div class="nav-group"><div class="nav-kicker">MULTIPLAYER</div><a class="nav-link" href="11-multiplayer-and-player-trading.html"><span class="nav-index">11</span><span>Multiplayer &amp; Player Trading</span></a></div><div class="nav-group"><div class="nav-kicker">PLAYER GUIDE</div><a class="nav-link active" href="12-interface-audio-and-accessibility.html"><span class="nav-index">12</span><span>Interface, Audio &amp; Accessibility</span></a><a class="nav-link" href="13-saving-settings-and-recovery.html"><span class="nav-index">13</span><span>Saving, Settings &amp; Recovery</span></a></div><div class="nav-group"><div class="nav-kicker">ENCYCLOPEDIA</div><a class="nav-link" href="14-world-and-location-encyclopedia.html"><span class="nav-index">14</span><span>World &amp; Location Encyclopedia</span></a><a class="nav-link" href="15-equipment-encyclopedia.html"><span class="nav-index">15</span><span>Equipment Encyclopedia</span></a></div><div class="nav-group"><div class="nav-kicker">STRATEGY</div><a class="nav-link" href="16-strategy-guide.html"><span class="nav-index">16</span><span>Strategy Guide</span></a></div><div class="nav-group"><div class="nav-kicker">SUPPORT</div><a class="nav-link" href="17-player-faq.html"><span class="nav-index">17</span><span>Player FAQ</span></a><a class="nav-link" href="18-glossary.html"><span class="nav-index">18</span><span>Glossary</span></a></div></nav>
+      <div class="sidebar-status"><span class="status-light"></span><div><b>ARCHIVE ONLINE</b><small>19 nodes indexed</small></div></div>
+    </aside>
+    <div class="sidebar-scrim" id="sidebarScrim"></div>
+    <main class="main-panel">
+      <article class="article">
+        <header class="article-header">
+          <div class="eyebrow"><span>PLAYER GUIDE</span><i></i><span>NODE 12</span></div>
+          <h1>Interface, Audio &amp; Accessibility</h1>
+          <p class="article-deck">During spaceflight, the HUD communicates:</p>
+          <div class="article-meta"><span><i class="meta-dot cyan"></i> PLAYER HANDBOOK</span><span><i class="meta-dot amber"></i> CURRENT GUIDE</span></div>
+        </header>
+        <div class="article-content"><p><a href="11-multiplayer-and-player-trading.html">← Multiplayer &amp; Player Trading</a> · <a href="13-saving-settings-and-recovery.html">Saving, Settings &amp; Recovery →</a></p>
+<h2 id="the-main-hud">The main HUD<a class="anchor" href="#the-main-hud" aria-label="Link to The main HUD">#</a></h2>
+<p>During spaceflight, the HUD communicates:</p>
+<ul class="wiki-list"><li>current location and target;</li><li>distance and direction;</li><li>hull and shield status;</li><li>fuel;</li><li>active navigation;</li><li>combat brackets and lead marker;</li><li>interaction prompts;</li><li>nearby hazards and contacts;</li><li>recent messages.</li></ul>
+<p>Pay attention to both the large bars and the smaller system information. Hull damage can reduce the performance of individual systems.</p>
+<h2 id="navigation-colors-and-markers">Navigation colors and markers<a class="anchor" href="#navigation-colors-and-markers" aria-label="Link to Navigation colors and markers">#</a></h2>
+<ul class="wiki-list"><li>Amber commonly indicates a selected objective, warning, or unfinished progress.</li><li>Cyan highlights navigation, information, and completed survey elements.</li><li>Green indicates successful actions or fully cleared locations.</li><li>Red indicates damage, danger, failure, or an unavailable action.</li></ul>
+<p>Exact labels remain more important than color alone.</p>
+<h2 id="system-and-galaxy-charts">System and galaxy charts<a class="anchor" href="#system-and-galaxy-charts" aria-label="Link to System and galaxy charts">#</a></h2>
+<p>The system chart is a planning view, not just a map. It shows orbit layout, stations, planets, fields, contacts, derelicts, and the ship.</p>
+<p>The galaxy chart shows danger, travel distance, visited locations, reachability, and the central wormhole.</p>
+<p>Use historical charts to review previously visited places.</p>
+<h2 id="surface-interface">Surface interface<a class="anchor" href="#surface-interface" aria-label="Link to Surface interface">#</a></h2>
+<p>Planetary flight uses a compass and location markers. Unknown locations must be discovered by flying near them.</p>
+<p>The surface globe shows discovered locations, progress, the selected target, and multiplayer presence.</p>
+<p>On foot, interaction arrows help find nearby containers, devices, bodies, and the exit pad.</p>
+<h2 id="comparison-screens">Comparison screens<a class="anchor" href="#comparison-screens" aria-label="Link to Comparison screens">#</a></h2>
+<p>Whenever possible, the game compares a candidate item with the currently installed or equipped item.</p>
+<p>Look for:</p>
+<ul class="wiki-list"><li>green improvements;</li><li>red reductions;</li><li>mixed tradeoffs;</li><li>current condition;</li><li>effective performance;</li><li>storage or crew-capacity consequences.</li></ul>
+<p>A higher tier is not always an immediate upgrade if condition is poor or the item serves a different role.</p>
+<h2 id="confirmation-prompts">Confirmation prompts<a class="anchor" href="#confirmation-prompts" aria-label="Link to Confirmation prompts">#</a></h2>
+<p>Purchases, sales, dismissals, save deletion, ship disposition, and other serious decisions require confirmation.</p>
+<p>Read the full prompt. Some choices are mutually exclusive or permanent within the campaign.</p>
+<h2 id="help-guide">Help guide<a class="anchor" href="#help-guide" aria-label="Link to Help guide">#</a></h2>
+<p>Press <strong>F1</strong> to open the in-game help.</p>
+<p>Its tabs cover:</p>
+<ul class="wiki-list"><li>spaceflight;</li><li>planet and on-foot controls;</li><li>stations and crew;</li><li>combat and survival;</li><li>saving, settings, and multiplayer.</li></ul>
+<p>Use the left/right controls or number keys to change help tabs.</p>
+<h2 id="audio-settings">Audio settings<a class="anchor" href="#audio-settings" aria-label="Link to Audio settings">#</a></h2>
+<p>Open <strong>Settings</strong> with <strong>F10</strong>.</p>
+<p>Available audio options include:</p>
+<ul class="wiki-list"><li>master volume;</li><li>music volume;</li><li>sound-effect volume;</li><li>mute.</li></ul>
+<p>Use <strong>Backquote</strong> to mute quickly and <strong>[ / ]</strong> to change master volume during play.</p>
+<h2 id="adaptive-music">Adaptive music<a class="anchor" href="#adaptive-music" aria-label="Link to Adaptive music">#</a></h2>
+<p>Music changes with the current activity:</p>
+<ul class="wiki-list"><li>title and launch;</li><li>space travel;</li><li>combat;</li><li>maps;</li><li>planetary flight;</li><li>surface exploration;</li><li>on-foot combat;</li><li>stations.</li></ul>
+<p>A galaxy has its own consistent musical identity. Returning to the same campaign brings back familiar themes and moods.</p>
+<h2 id="sound-cues">Sound cues<a class="anchor" href="#sound-cues" aria-label="Link to Sound cues">#</a></h2>
+<p>Important actions have recognizable sounds:</p>
+<ul class="wiki-list"><li>rising confirmation cues;</li><li>falling back/cancel cues;</li><li>reward sounds;</li><li>shield and hull impacts;</li><li>distinct weapon families;</li><li>engine, landing, warp, and wormhole sounds.</li></ul>
+<p>Audio helps communicate danger and success, but essential information also appears visually.</p>
+<h2 id="display-settings">Display settings<a class="anchor" href="#display-settings" aria-label="Link to Display settings">#</a></h2>
+<p>Display options include:</p>
+<ul class="wiki-list"><li>fullscreen;</li><li>window size;</li><li>frame-rate cap;</li><li>FPS display.</li></ul>
+<p>The game supports common window sizes from 1280×720 through high-resolution and ultrawide displays, subject to the current desktop.</p>
+<p>Use <strong>F11</strong> or <strong>Alt + Enter</strong> for a quick fullscreen toggle.</p>
+<h2 id="mouse-and-keyboard-use">Mouse and keyboard use<a class="anchor" href="#mouse-and-keyboard-use" aria-label="Link to Mouse and keyboard use">#</a></h2>
+<p>All core game actions are available through keyboard and mouse. Menus support keyboard selection and confirmation, while most prominent buttons and map targets can also be clicked.</p>
+<p>On foot, the pointer becomes an aiming reticle.</p>
+<h2 id="reducing-visual-or-audio-strain">Reducing visual or audio strain<a class="anchor" href="#reducing-visual-or-audio-strain" aria-label="Link to Reducing visual or audio strain">#</a></h2>
+<ul class="wiki-list"><li>Lower or mute individual audio categories in Settings.</li><li>Use a stable frame-rate cap rather than uncapped rendering.</li><li>Choose a comfortable window size or borderless fullscreen.</li><li>Skip warp and landing cinematics with any key.</li><li>Pause in peaceful space before reading dense menus.</li><li>Use the map and autopilot to reduce long manual navigation.</li></ul>
+<hr class="section-rule">
+<p>Next: <a href="13-saving-settings-and-recovery.html">Saving, Settings &amp; Recovery →</a></p></div>
+        <nav class="article-pager" aria-label="Previous and next pages"><a class="pager-card prev" href="11-multiplayer-and-player-trading.html"><span class="pager-label">PREV</span><span class="pager-title">← Multiplayer &amp; Player Trading</span></a><a class="pager-card next" href="13-saving-settings-and-recovery.html"><span class="pager-label">NEXT</span><span class="pager-title">→ Saving, Settings &amp; Recovery</span></a></nav>
+        <footer class="article-footer"><span>WAYWARD COSMOS // EXPEDITION ARCHIVE</span><a href="#top" id="backToTop">RETURN TO TOP ↑</a></footer>
+      </article>
+      <aside class="page-rail"><div class="toc-card"><div class="toc-title">ON THIS PAGE</div><nav><a class="toc-link level-2" href="#the-main-hud">The main HUD</a><a class="toc-link level-2" href="#navigation-colors-and-markers">Navigation colors and markers</a><a class="toc-link level-2" href="#system-and-galaxy-charts">System and galaxy charts</a><a class="toc-link level-2" href="#surface-interface">Surface interface</a><a class="toc-link level-2" href="#comparison-screens">Comparison screens</a><a class="toc-link level-2" href="#confirmation-prompts">Confirmation prompts</a><a class="toc-link level-2" href="#help-guide">Help guide</a><a class="toc-link level-2" href="#audio-settings">Audio settings</a><a class="toc-link level-2" href="#adaptive-music">Adaptive music</a><a class="toc-link level-2" href="#sound-cues">Sound cues</a><a class="toc-link level-2" href="#display-settings">Display settings</a><a class="toc-link level-2" href="#mouse-and-keyboard-use">Mouse and keyboard use</a><a class="toc-link level-2" href="#reducing-visual-or-audio-strain">Reducing visual or audio strain</a></nav></div><div class="rail-chip"><span></span>PILOT-FOCUSED REFERENCE</div></aside>
+    </main>
+  </div>
+  <div class="search-modal" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchTitle" hidden>
+    <div class="search-backdrop" data-close-search></div>
+    <section class="search-panel">
+      <div class="search-box"><span class="search-glyph">⌕</span><input id="searchInput" type="search" autocomplete="off" placeholder="Search systems, gear, planets…" aria-labelledby="searchTitle"><kbd>ESC</kbd></div>
+      <h2 id="searchTitle" class="sr-only">Search the Wayward Cosmos Wiki</h2>
+      <div class="search-hint" id="searchHint">TYPE TO QUERY 19 ARCHIVE NODES</div>
+      <div class="search-results" id="searchResults"></div>
+    </section>
+  </div>
+  <script src="assets/js/wiki.js" defer></script>
+</body>
+</html>

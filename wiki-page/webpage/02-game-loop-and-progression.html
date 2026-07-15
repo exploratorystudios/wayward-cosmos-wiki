@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Wayward Cosmos follows one persistent expedition. The ship, crew, equipment, discoveries, and losses all belong to the same campaign.">
+  <title>The Expedition Loop · Wayward Cosmos Wiki</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/wiki.css">
+</head>
+<body data-page="02-game-loop-and-progression.html">
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="reading-progress" id="readingProgress"></div>
+  <header class="topbar">
+    <button class="icon-button menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="brand brand-mobile" href="index.html"><span class="brand-mark">WC</span><span>WAYWARD <b>COSMOS</b></span></a>
+    <button class="search-trigger" id="searchTrigger" aria-label="Search wiki"><span class="search-glyph">⌕</span><span class="search-copy">Search the archives</span><kbd>/</kbd></button>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head">
+        <a class="brand" href="index.html"><span class="brand-mark">WC</span><span class="brand-words">WAYWARD <b>COSMOS</b><small>EXPEDITION ARCHIVE</small></span></a>
+        <button class="icon-button close-menu" id="closeMenu" aria-label="Close navigation">×</button>
+      </div>
+      <nav class="primary-nav" aria-label="Wiki navigation"><div class="nav-group"><div class="nav-kicker">OVERVIEW</div><a class="nav-link" href="index.html"><span class="nav-index">⌂</span><span>Home</span></a></div><div class="nav-group"><div class="nav-kicker">PILOT HANDBOOK</div><a class="nav-link" href="01-getting-started-and-controls.html"><span class="nav-index">01</span><span>Getting Started</span></a><a class="nav-link active" href="02-game-loop-and-progression.html"><span class="nav-index">02</span><span>The Expedition Loop</span></a><a class="nav-link" href="03-galaxy-navigation-and-wormholes.html"><span class="nav-index">03</span><span>Galaxy Map, Travel &amp; Wormholes</span></a><a class="nav-link" href="04-star-systems-and-spaceflight.html"><span class="nav-index">04</span><span>Star Systems &amp; Spaceflight</span></a><a class="nav-link" href="05-space-combat.html"><span class="nav-index">05</span><span>Space Combat</span></a><a class="nav-link" href="06-planets-and-surface-flight.html"><span class="nav-index">06</span><span>Planets &amp; Surface Flight</span></a><a class="nav-link" href="07-surface-sites-and-on-foot-exploration.html"><span class="nav-index">07</span><span>Surface Sites &amp; On-Foot Exploration</span></a><a class="nav-link" href="08-crew-and-personal-gear.html"><span class="nav-index">08</span><span>Crew &amp; Personal Gear</span></a><a class="nav-link" href="09-ships-parts-and-fleet.html"><span class="nav-index">09</span><span>Ships, Parts &amp; Fleet</span></a><a class="nav-link" href="10-stations-economy-and-salvage.html"><span class="nav-index">10</span><span>Stations, Economy &amp; Salvage</span></a></div><div class="nav-group"><div class="nav-kicker">MULTIPLAYER</div><a class="nav-link" href="11-multiplayer-and-player-trading.html"><span class="nav-index">11</span><span>Multiplayer &amp; Player Trading</span></a></div><div class="nav-group"><div class="nav-kicker">PLAYER GUIDE</div><a class="nav-link" href="12-interface-audio-and-accessibility.html"><span class="nav-index">12</span><span>Interface, Audio &amp; Accessibility</span></a><a class="nav-link" href="13-saving-settings-and-recovery.html"><span class="nav-index">13</span><span>Saving, Settings &amp; Recovery</span></a></div><div class="nav-group"><div class="nav-kicker">ENCYCLOPEDIA</div><a class="nav-link" href="14-world-and-location-encyclopedia.html"><span class="nav-index">14</span><span>World &amp; Location Encyclopedia</span></a><a class="nav-link" href="15-equipment-encyclopedia.html"><span class="nav-index">15</span><span>Equipment Encyclopedia</span></a></div><div class="nav-group"><div class="nav-kicker">STRATEGY</div><a class="nav-link" href="16-strategy-guide.html"><span class="nav-index">16</span><span>Strategy Guide</span></a></div><div class="nav-group"><div class="nav-kicker">SUPPORT</div><a class="nav-link" href="17-player-faq.html"><span class="nav-index">17</span><span>Player FAQ</span></a><a class="nav-link" href="18-glossary.html"><span class="nav-index">18</span><span>Glossary</span></a></div></nav>
+      <div class="sidebar-status"><span class="status-light"></span><div><b>ARCHIVE ONLINE</b><small>19 nodes indexed</small></div></div>
+    </aside>
+    <div class="sidebar-scrim" id="sidebarScrim"></div>
+    <main class="main-panel">
+      <article class="article">
+        <header class="article-header">
+          <div class="eyebrow"><span>PILOT HANDBOOK</span><i></i><span>NODE 02</span></div>
+          <h1>The Expedition Loop</h1>
+          <p class="article-deck">Wayward Cosmos follows one persistent expedition. The ship, crew, equipment, discoveries, and losses all belong to the same campaign.</p>
+          <div class="article-meta"><span><i class="meta-dot cyan"></i> PLAYER HANDBOOK</span><span><i class="meta-dot amber"></i> CURRENT GUIDE</span></div>
+        </header>
+        <div class="article-content"><p><a href="01-getting-started-and-controls.html">← Getting Started</a> · <a href="03-galaxy-navigation-and-wormholes.html">Galaxy Map, Travel &amp; Wormholes →</a></p>
+<p>Wayward Cosmos follows one persistent expedition. The ship, crew, equipment, discoveries, and losses all belong to the same campaign.</p>
+<h2 id="the-main-loop">The main loop<a class="anchor" href="#the-main-loop" aria-label="Link to The main loop">#</a></h2>
+<ol class="wiki-list"><li><strong>Choose an opportunity.</strong> Find a planet, hostile contact, asteroid field, derelict, station, or deep-space signal.</li><li><strong>Travel there.</strong> Spend fuel, manage distance, and watch for danger.</li><li><strong>Gain something.</strong> Mine resources, win a bounty, salvage equipment, survey a world, or clear a surface site.</li><li><strong>Return to safety.</strong> Sell cargo, repair damage, hire crew, compare upgrades, and manage stored ships.</li><li><strong>Push farther outward.</strong> Higher danger means stronger enemies and better rewards.</li><li><strong>Reach the center.</strong> Survive the wormhole system and enter a more dangerous galaxy.</li></ol>
+<h2 id="danger-rating">Danger rating<a class="anchor" href="#danger-rating" aria-label="Link to Danger rating">#</a></h2>
+<p>Every destination has a danger rating from 0 to 5.</p>
+<div class="table-scroll"><table><thead><tr><th>Danger</th><th>What to expect</th></tr></thead><tbody>
+<tr><td>0</td><td>home territory, lighter enemies, early equipment</td></tr>
+<tr><td>1</td><td>manageable nearby systems and small hostile groups</td></tr>
+<tr><td>2</td><td>stronger patrols and better shop or loot choices</td></tr>
+<tr><td>3</td><td>serious frontier combat and valuable rewards</td></tr>
+<tr><td>4</td><td>deep-space enemies, advanced gear, costly mistakes</td></tr>
+<tr><td>5</td><td>the strongest regional threats and best local opportunities</td></tr>
+</tbody></table></div>
+<p>Danger affects enemy toughness, damage, group size, on-foot defenders, bounties, loot, hires, and ships for sale. It describes the region, not a guarantee that every encounter will be equally difficult.</p>
+<h2 id="equipment-tiers">Equipment tiers<a class="anchor" href="#equipment-tiers" aria-label="Link to Equipment tiers">#</a></h2>
+<p>The first galaxy mainly provides T1–T5 equipment.</p>
+<ul class="wiki-list"><li>T1–T3: ordinary early and middle equipment.</li><li>T4: <strong>Proto</strong> equipment.</li><li>T5: <strong>Relic</strong> equipment.</li></ul>
+<p>A deeper galaxy opens a new five-tier range. Higher tiers gain prefixes such as Astral, Mythic, Eternal, Cosmic, and Ascendant.</p>
+<p>Tier is not everything. A badly damaged high-tier ship system may perform worse than a healthy lower-tier one. Compare the effective numbers shown by the game.</p>
+<h2 id="lasting-progress">Lasting progress<a class="anchor" href="#lasting-progress" aria-label="Link to Lasting progress">#</a></h2>
+<ul class="wiki-list"><li>Better ship systems.</li><li>Better personal weapons, suits, and shield emitters.</li><li>A larger and more capable crew roster.</li><li>Additional backup crew berths.</li><li>Stronger hull plating through annealing.</li><li>Stored replacement ships.</li><li>More credits, supplies, and repair kits.</li><li>Surveyed planets and cleared locations.</li><li>Access to deeper galaxies and equipment tiers.</li></ul>
+<h2 id="permanent-losses-and-choices">Permanent losses and choices<a class="anchor" href="#permanent-losses-and-choices" aria-label="Link to Permanent losses and choices">#</a></h2>
+<h3 id="crew-members">Crew members<a class="anchor" href="#crew-members" aria-label="Link to Crew members">#</a></h3>
+<p>Crew deaths remain part of the campaign unless you load an earlier save. You must choose a survivor to become the new active explorer.</p>
+<h3 id="the-active-ship">The active ship<a class="anchor" href="#the-active-ship" aria-label="Link to The active ship">#</a></h3>
+<p>A destroyed active ship is lost. Surviving crew continue in a stored ship at the last station. With no replacement, you must load a save.</p>
+<h3 id="derelicts">Derelicts<a class="anchor" href="#derelicts" aria-label="Link to Derelicts">#</a></h3>
+<p>Choosing to salvage or claim a derelict is permanent. You cannot strip its best contents and then claim the hull.</p>
+<h3 id="sales-and-dismissals">Sales and dismissals<a class="anchor" href="#sales-and-dismissals" aria-label="Link to Sales and dismissals">#</a></h3>
+<p>Confirmed sales and crew dismissals become part of the campaign. Read confirmation prompts carefully.</p>
+<h2 id="completion-rules">Completion rules<a class="anchor" href="#completion-rules" aria-label="Link to Completion rules">#</a></h2>
+<h3 id="hostile-ship-group">Hostile ship group<a class="anchor" href="#hostile-ship-group" aria-label="Link to Hostile ship group">#</a></h3>
+<p>Destroy the entire group to clear the contact and receive its bounty.</p>
+<h3 id="surface-location">Surface location<a class="anchor" href="#surface-location" aria-label="Link to Surface location">#</a></h3>
+<p>A location is fully cleared only when all enemies are defeated, all containers are opened, and all recoverable equipment on bodies is claimed.</p>
+<h3 id="planet">Planet<a class="anchor" href="#planet" aria-label="Link to Planet">#</a></h3>
+<p>A planet is complete when all its locations have been discovered and cleared.</p>
+<h2 id="a-balanced-expedition-keeps">A balanced expedition keeps<a class="anchor" href="#a-balanced-expedition-keeps" aria-label="Link to A balanced expedition keeps">#</a></h2>
+<ul class="wiki-list"><li>enough fuel to reach safety;</li><li>several repair kits;</li><li>a healthy jump drive;</li><li>at least one capable on-foot explorer;</li><li>free cargo and pack space;</li><li>a stored replacement ship when affordable;</li><li>a recent manual save.</li></ul>
+<hr class="section-rule">
+<p>Next: <a href="03-galaxy-navigation-and-wormholes.html">Galaxy Map, Travel &amp; Wormholes →</a></p></div>
+        <nav class="article-pager" aria-label="Previous and next pages"><a class="pager-card prev" href="01-getting-started-and-controls.html"><span class="pager-label">PREV</span><span class="pager-title">← Getting Started</span></a><a class="pager-card next" href="03-galaxy-navigation-and-wormholes.html"><span class="pager-label">NEXT</span><span class="pager-title">→ Galaxy Map, Travel &amp; Wormholes</span></a></nav>
+        <footer class="article-footer"><span>WAYWARD COSMOS // EXPEDITION ARCHIVE</span><a href="#top" id="backToTop">RETURN TO TOP ↑</a></footer>
+      </article>
+      <aside class="page-rail"><div class="toc-card"><div class="toc-title">ON THIS PAGE</div><nav><a class="toc-link level-2" href="#the-main-loop">The main loop</a><a class="toc-link level-2" href="#danger-rating">Danger rating</a><a class="toc-link level-2" href="#equipment-tiers">Equipment tiers</a><a class="toc-link level-2" href="#lasting-progress">Lasting progress</a><a class="toc-link level-2" href="#permanent-losses-and-choices">Permanent losses and choices</a><a class="toc-link level-3" href="#crew-members">Crew members</a><a class="toc-link level-3" href="#the-active-ship">The active ship</a><a class="toc-link level-3" href="#derelicts">Derelicts</a><a class="toc-link level-3" href="#sales-and-dismissals">Sales and dismissals</a><a class="toc-link level-2" href="#completion-rules">Completion rules</a><a class="toc-link level-3" href="#hostile-ship-group">Hostile ship group</a><a class="toc-link level-3" href="#surface-location">Surface location</a><a class="toc-link level-3" href="#planet">Planet</a><a class="toc-link level-2" href="#a-balanced-expedition-keeps">A balanced expedition keeps</a></nav></div><div class="rail-chip"><span></span>PILOT-FOCUSED REFERENCE</div></aside>
+    </main>
+  </div>
+  <div class="search-modal" id="searchModal" role="dialog" aria-modal="true" aria-labelledby="searchTitle" hidden>
+    <div class="search-backdrop" data-close-search></div>
+    <section class="search-panel">
+      <div class="search-box"><span class="search-glyph">⌕</span><input id="searchInput" type="search" autocomplete="off" placeholder="Search systems, gear, planets…" aria-labelledby="searchTitle"><kbd>ESC</kbd></div>
+      <h2 id="searchTitle" class="sr-only">Search the Wayward Cosmos Wiki</h2>
+      <div class="search-hint" id="searchHint">TYPE TO QUERY 19 ARCHIVE NODES</div>
+      <div class="search-results" id="searchResults"></div>
+    </section>
+  </div>
+  <script src="assets/js/wiki.js" defer></script>
+</body>
+</html>
