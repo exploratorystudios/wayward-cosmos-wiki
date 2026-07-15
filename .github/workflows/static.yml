@@ -36,8 +36,8 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
-          path: '.'
+          # Change this path to point to your specific subfolder (e.g., './dist' or './src')
+          path: 'wiki-page/webpage'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
